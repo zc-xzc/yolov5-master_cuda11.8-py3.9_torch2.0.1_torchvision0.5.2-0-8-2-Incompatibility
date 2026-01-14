@@ -1,0 +1,30 @@
+# YOLOv5核心无用文件
+weights/
+runs/
+*.pt
+*.onnx
+*.engine
+*.pth
+# Python环境
+venv/
+env/
+conda_env/
+# 缓存与编译文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# IDE配置
+.idea/
+.vscode/
+*.swp
+# 系统文件
+.DS_Store
+Thumbs.db
+# 日志与临时文件
+*.log
+*.tmp
+*.cache
+# 数据集（若数据集过大，保留注释；若要上传，删除下面两行）
+# datasets/
+# data/images/

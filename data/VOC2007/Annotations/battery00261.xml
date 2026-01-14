@@ -1,0 +1,26 @@
+<annotation>
+	<folder>battery</folder>
+	<filename>battery00261.jpg</filename>
+	<path>C:\Users\22278\PycharmProjects\Water_robot\Stereo-Detection-main\yolov5-v6.1-pytorch-master\VOCdevkit\VOC2007\JPEGImages\battery\battery00261.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>218</width>
+		<height>198</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>battery</name>
+		<pose>Unspecified</pose>
+		<truncated>1</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>15</xmin>
+			<ymin>43</ymin>
+			<xmax>218</xmax>
+			<ymax>152</ymax>
+		</bndbox>
+	</object>
+</annotation>

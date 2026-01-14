@@ -1,0 +1,14 @@
+<annotation verified="yes">
+	<folder>battery</folder>
+	<filename>battery00590.jpg</filename>
+	<path>C:\Users\22278\PycharmProjects\Water_robot\Stereo-Detection-main\yolov5-v6.1-pytorch-master\VOCdevkit\VOC2007\JPEGImages\battery\battery00590.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>275</width>
+		<height>183</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+</annotation>

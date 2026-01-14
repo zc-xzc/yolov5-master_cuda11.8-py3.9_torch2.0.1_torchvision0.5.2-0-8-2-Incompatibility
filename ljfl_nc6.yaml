@@ -1,0 +1,7 @@
+
+train: D:\yolov5-master\dataset\dataset1\train\images
+val: D:\yolov5-master\dataset\dataset1\images
+
+nc: 6
+
+names: ['battery', 'bottle', 'carrots', 'cobblestone', 'potato', 'turnip']

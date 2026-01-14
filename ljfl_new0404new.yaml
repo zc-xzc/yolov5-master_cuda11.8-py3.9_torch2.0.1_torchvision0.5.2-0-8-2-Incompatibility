@@ -1,0 +1,8 @@
+
+train: D:\yolov5-master\dataset\dataset_all\train\images
+val: D:\yolov5-master\dataset\dataset_all\val\images
+test: D:\yolov5-master\dataset\dataset_all\test\images
+
+nc: 10
+
+names: ['can', 'bottle', 'battery','medicine', 'ointment', 'brick', 'potato','carrot', 'turnip', 'cobblestone']

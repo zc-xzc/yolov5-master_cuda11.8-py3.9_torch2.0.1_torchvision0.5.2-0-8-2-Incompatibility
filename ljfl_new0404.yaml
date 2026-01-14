@@ -1,0 +1,6 @@
+train: D:\yolov5-master\dataset\dataset2\train\images
+val: D:\yolov5-master\dataset\dataset2\val\images
+
+nc: 8
+
+names: ['can', 'bottle', 'battery','medicine', 'ointment', 'brick', 'potato','carrot']
