@@ -1,3 +1,7 @@
+<!-- upstream-notice -->
+> [!IMPORTANT]
+> This repository is a modified Ultralytics YOLOv5 snapshot distributed under AGPL-3.0. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution and license obligations.
+
 <div align="center">
   <p>
     <a align="center" href="https://ultralytics.com/yolov5" target="_blank">
